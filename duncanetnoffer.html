@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holy Toledo! $64 Per Customer Special Holiday Offer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        crimson: {
+                            600: '#DC2626',
+                            700: '#B91C1C',
+                            800: '#991B1B',
+                            900: '#7F1D1D',
+                        },
+                        emerald: {
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065F46',
+                            900: '#064E3B',
+                        },
+                        gold: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #064E3B 0%, #022c22 50%, #7F1D1D 100%);
+            background-attachment: fixed;
+        }
+
+        .heading-font {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Festive Shimmer & Pulse Animation for CTA Buttons */
+        @keyframes shine {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .cta-button {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px -5px rgba(245, 158, 11, 0.4), 0 8px 10px -6px rgba(245, 158, 11, 0.2);
+        }
+
+        .cta-button::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(
+                60deg,
+                transparent 30%,
+                rgba(255, 255, 255, 0.3) 50%,
+                transparent 70%
+            );
+            transform: translateX(-100%);
+            animation: shine 3.5s infinite;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 20px 30px -10px rgba(245, 158, 11, 0.6), 0 10px 15px -5px rgba(245, 158, 11, 0.4);
+        }
+
+        .img-hover {
+            transition: all 0.4s ease;
+        }
+
+        .img-hover:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 35px rgba(251, 191, 36, 0.6);
+        }
+
+        /* Holiday Ribbon / Accent Styling */
+        .holiday-border {
+            border-image: linear-gradient(to right, #FBBF24, #EF4444, #10B981, #FBBF24) 1;
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-800 py-8 px-4 sm:px-6 lg:px-8">
+
+    <!-- Top Festive Banner Decor -->
+    <div class="max-w-4xl mx-auto mb-6 text-center text-gold-400 font-semibold tracking-wider uppercase text-xs sm:text-sm flex items-center justify-center gap-2">
+        <span>✨ EXCLUSIVE HOLIDAY OFFER ✨</span>
+    </div>
+
+    <!-- Main Outer Container -->
+    <main class="max-w-4xl mx-auto bg-slate-50 rounded-2xl shadow-2xl overflow-hidden border-4 border-gold-500/80">
+        
+        <!-- Festive Top Accent Bar -->
+        <div class="h-3 bg-gradient-to-r from-emerald-600 via-gold-400 to-crimson-600"></div>
+
+        <!-- Inner Content Area -->
+        <div class="p-6 sm:p-10 lg:p-12 space-y-8">
+
+            <!-- Header Section -->
+            <header class="text-center space-y-4">
+                <!-- Main Headline -->
+                <h1 class="heading-font text-2xl sm:text-4xl lg:text-5xl font-black text-crimson-800 leading-tight">
+                    Holy Toledo! I'm averaging <span class="bg-gradient-to-r from-emerald-700 to-emerald-600 text-white px-3 py-1 rounded-lg inline-block my-1 shadow-md">$64 per customer</span> on a product with a <span class="text-gold-600 underline decoration-crimson-600 decoration-4">$17 intro price</span>.
+                </h1>
+
+                <!-- Subheadline -->
+                <div class="inline-block bg-emerald-900/10 border-2 border-emerald-700/30 rounded-xl px-6 py-3 mt-2">
+                    <h2 class="heading-font text-lg sm:text-2xl font-bold text-emerald-900">
+                        🎁 Bonus: How I Got 150 Bucks For Free
+                    </h2>
+                </div>
+            </header>
+
+            <!-- Centered Hyperlinked Image Section -->
+            <div class="flex flex-col items-center justify-center my-6">
+                <a href="https://warriorplus.com/o2/a/s1j5sx5/0" target="_blank" rel="noopener noreferrer" class="block group">
+                    <div class="relative p-2 rounded-2xl bg-gradient-to-r from-crimson-600 via-gold-500 to-emerald-600 shadow-xl">
+                        <img 
+                            src="https://duncan-github-io.duncanmacfadyen6.workers.dev/salesproofetn.png" 
+                            alt="Proof of Earnings - Exit Traffic Network" 
+                            class="img-hover rounded-xl max-w-full h-auto mx-auto block shadow-md border-2 border-white"
+                            onerror="this.onerror=null; this.src='https://placehold.co/700x400/064E3B/ffffff?text=Sales+Proof+Image';"
+                        >
+                    </div>
+                </a>
+            </div>
+
+            <!-- Body Paragraphs - Part 1 -->
+            <div class="prose prose-lg max-w-none text-slate-700 space-y-5 leading-relaxed text-base sm:text-lg">
+                <p>
+                    So how am I averaging $64 per customer when the price that they see when they check out the website is only $17? This is done through very good upsell offers. I have around a 50% upsell rate, meaning about half the people who are buying upsell to something. And by something, there's some very big sales in this group of customers.
+                </p>
+                
+                <p class="p-4 bg-emerald-50 rounded-xl border-l-4 border-emerald-600 font-medium text-emerald-950">
+                    My last sale was $141 in profits for just that last customer. This is beating my old favorite product that paid 100% commissions. Well, this one pays about 50%. How is that possible?
+                </p>
+            </div>
+
+            <!-- First Centered Call to Action Button -->
+            <div class="text-center py-4">
+                <a href="https://warriorplus.com/o2/a/s1j5sx5/0" target="_blank" rel="noopener noreferrer" class="cta-button inline-flex items-center justify-center w-full sm:w-auto px-8 py-5 text-xl sm:text-2xl font-extrabold text-slate-900 bg-gradient-to-r from-gold-400 via-gold-500 to-amber-500 hover:from-amber-400 hover:to-gold-400 rounded-2xl border-2 border-gold-400 shadow-2xl transition-all">
+                    <span>🎄 Get Exit Traffic Network ➔</span>
+                </a>
+            </div>
+
+            <!-- Body Paragraphs - Part 2 -->
+            <div class="prose prose-lg max-w-none text-slate-700 space-y-5 leading-relaxed text-base sm:text-lg">
+                <p>
+                    Well, when you have a good, solid upsell funnel, then you get better results. This is a traffic product, and the upsells are for more traffic. This makes it easier for the customer to understand. If they want more traffic, it's just easier for them to understand they need to upsell. And frankly, it's working like a charm.
+                </p>
+                <p>
+                    It's nice being frank when the frank news is actually good news for a change. I love 100% commission products, but you have to have a good funnel to maximize your profits. The exit traffic network funnel is working really good to get upsells.
+                </p>
+                <p>
+                    I fully recommend this as a product to sell, but you do need to get it. It's at least $17, but there's no other requirement to get an affiliate link. Also, the affiliate link is good forever. For example, if you get the $17 deal for one year, the affiliate link lasts forever, even if the one-year traffic deal is up.
+                </p>
+                <div class="bg-crimson-50 p-6 rounded-2xl border border-crimson-200 text-crimson-950 font-semibold text-center text-lg sm:text-xl">
+                    Just ask yourself, can you beat a potential of $64 per customer? If not, then you need to take this deal.
+                </div>
+            </div>
+
+            <!-- Second Centered Call to Action Button -->
+            <div class="text-center py-4">
+                <a href="https://warriorplus.com/o2/a/s1j5sx5/0" target="_blank" rel="noopener noreferrer" class="cta-button inline-flex items-center justify-center w-full sm:w-auto px-8 py-5 text-xl sm:text-2xl font-extrabold text-slate-900 bg-gradient-to-r from-gold-400 via-gold-500 to-amber-500 hover:from-amber-400 hover:to-gold-400 rounded-2xl border-2 border-gold-400 shadow-2xl transition-all">
+                    <span>🚀 Get Exit Traffic Network ➔</span>
+                </a>
+            </div>
+
+            <hr class="border-t-2 border-slate-200 my-8">
+
+            <!-- BONUS SECTION 1 -->
+            <section class="bg-gradient-to-br from-emerald-900 to-emerald-950 text-white p-6 sm:p-8 rounded-2xl shadow-xl relative overflow-hidden border border-emerald-700">
+                <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-emerald-700/20 rounded-full blur-2xl"></div>
+                
+                <span class="inline-block px-3 py-1 bg-gold-500 text-slate-950 font-bold text-xs uppercase tracking-wider rounded-md mb-3">
+                    Bonus #1
+                </span>
+                <h3 class="heading-font text-xl sm:text-2xl font-bold text-gold-400 mb-3">
+                    Basic Bonus For 1 URL Slot
+                </h3>
+                <p class="text-emerald-100 text-base sm:text-lg leading-relaxed">
+                    I will give you a copy of this page with your affiliate link even for just the $17 purchase.
+                </p>
+            </section>
+
+            <!-- BONUS SECTION 2 -->
+            <section class="bg-gradient-to-br from-crimson-900 to-red-950 text-white p-6 sm:p-8 rounded-2xl shadow-xl relative overflow-hidden border border-crimson-700">
+                <div class="absolute -right-6 -bottom-6 w-32 h-32 bg-crimson-700/20 rounded-full blur-2xl"></div>
+
+                <div class="text-center mb-6">
+                    <span class="inline-block px-4 py-1 bg-gold-400 text-slate-950 font-extrabold text-xs sm:text-sm uppercase tracking-wider rounded-full mb-2">
+                        ⭐ Special High-Value Package ⭐
+                    </span>
+                    <h3 class="heading-font text-2xl sm:text-3xl font-extrabold text-white">
+                        Bonuses For Getting ETN Accelerator
+                    </h3>
+                </div>
+
+                <div class="space-y-4 text-slate-100 text-base sm:text-lg leading-relaxed">
+                    <p>
+                        If you get the ETN Accelerator, then I'm going to give you lifetime coaching and a whole bunch of other stuff. I will pay you up to $5,000 commissions in my upcoming Lifetime Commissions Program. I'll also show you how I got $150 for free to invest in real estate.
+                    </p>
+                    <p class="bg-crimson-950/60 p-4 rounded-xl border border-crimson-700/50 text-gold-300 font-medium">
+                        Just the 150-dollar trick is worth the package because this, by itself, is an amazing bonus to offer your own prospects and customers.
+                    </p>
+                    <div class="pt-4 border-t border-crimson-800/80 text-center">
+                        <p class="font-bold text-lg text-white">
+                            📩 Email Jimmy Boyd at 
+                            <a href="mailto:teamcustomize.com@gmail.com" class="text-gold-400 underline hover:text-gold-300 transition-colors">
+                                teamcustomize.com@gmail.com
+                            </a> 
+                            on the same day that you order.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Footer Accent & Copyright -->
+        <footer class="bg-slate-950 text-slate-400 text-center py-6 px-4 text-xs sm:text-sm">
+            <p>© All Rights Reserved. Special Holiday Promotional Page.</p>
+        </footer>
+    </main>
+
+</body>
+</html>
